@@ -1,0 +1,24 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "God of War",
+      "preco": 199.9
+    },
+    {
+      "id": 2,
+      "nome": "FIFA 24",
+      "preco": 249.9
+    },
+    {
+      "id": 3,
+      "nome": "Call of Duty",
+      "preco": 299.9
+    },
+    {
+      "nome": "Marios Brothes",
+      "preco": 199,
+      "id": 4
+    }
+  ]
+}

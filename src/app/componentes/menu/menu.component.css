@@ -1,0 +1,12 @@
+.navbar {
+  padding: 10px 20px;
+}
+
+.nav-link {
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}

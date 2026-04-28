@@ -1,0 +1,33 @@
+<div class="container mt-4">
+  <h2>Lista de Produtos</h2>
+
+  <table class="table table-bordered">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Produto</th>
+        <th>Preço</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let produto of produtos">
+        <td>{{ produto.id }}</td>
+        <td>{{ produto.nome }}</td>
+        <td>R$ {{ produto.preco }}</td>
+        <td>
+          <div class="d-flex justify-content-center">
+            <button class="btn btn-warning btn-sm me-2" (click)="editar(produto)">
+              ✏️ Editar
+            </button>
+
+            <button class="btn btn-danger btn-sm" (click)="excluir(produto.id)">
+              🗑️ Excluir
+            </button>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
